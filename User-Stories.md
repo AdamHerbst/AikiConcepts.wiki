@@ -4,7 +4,7 @@ User Stories:
 
 #1.1 - While on the Programs page the user may click the Home, programs, or schedules and fees links. The user clicks the Home link at the top or bottom and is taken to the Home page which has the same 2 header and footer navigation areas. "Home" is displayed in big black letters, with "Home page Content" underneath that. There is also some Lorem Ipsum dummy content there. The user may click any other navigation link from here.
 
-#1.2 - Similar to 1.1. While on the Home page the user may click the Home, programs, or schedules and fees links. The user hovers over the Programs navigation link at the top and clicks the Schedules and Fees link that appears. The user is taken to the Schedules and Fees page which has the same 2 header and footer navigation areas. "Schedules and Fees" is displayed in big black letters, with "The is the Schedules and Fees Page." underneath that. The user may click any other navigation link from here.
+#1.2 - Similar to 1.1. While on the Home page the user may click the Home, programs, or schedules and fees links. The user hovers over the Programs navigation link at the top and clicks the Schedules and Fees link that appears. The user is taken to the Schedules and Fees page which has the same 2 header and footer navigation areas. "Schedules and Fees" is displayed in big black letters, with "This is the Schedules and Fees Page." underneath that. The user may click any other navigation link from here.
 
 
 
