@@ -2,4 +2,4 @@ U.S. #3.0 - The user logs in to aikido.test/wp-login.php with the username user1
 
 U.S. #3.1 - The user attempts to make a post with the same title as an existing page. (Ex. aikido.test/programs name the post programs) the post is unsuccessful because it is now at a more specific URL. 
 
-U.S. #3.2 - After going to the homepage the user can click on "Blog" and a widget with the latest blog posts is displayed to the left of the content.
+U.S. #3.2 - After going to the homepage at aikido.test the user can click on "Blog" and a widget with the latest blog posts is displayed to the left of the content.
