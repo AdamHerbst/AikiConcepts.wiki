@@ -1,0 +1,3 @@
+U.S. #4.0 - The user will go to any page of the site and see a white header with black hyperlinks in the middle. The active page is displayed as a red hyperlink with a red underline to it. The Aikiconcepts logo will be visible to the user in the upper left of the header while location and contact information is visible in the right part of the header.
+
+U.S. #4.1 - There is also a red footer visible to the user at the bottom of the site that has some basic information visible to the user such as location and class times. 
