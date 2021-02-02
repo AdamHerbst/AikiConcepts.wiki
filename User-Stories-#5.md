@@ -4,4 +4,4 @@ U.S. #5.1 - The user opens Google Chrome using any screen size of device and is 
 
 U.S. #5.2 - The user goes to the navigation and clicks on any page. After clicking any page the active navigation link has a red underline and is in red.
 
-U.S. #5.3 - The user goes to a page of the site and sees recent blog posts in the footer.
+U.S. #5.3 - The user goes to a page of the site and sees the three most recent blog posts in the footer.
