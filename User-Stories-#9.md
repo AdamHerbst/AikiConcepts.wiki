@@ -1,1 +1,1 @@
-User Story - #9.0 - 
+User Story #9.0 - The user goes to www.adamherbst.com/aikiconcepts and sees more complete content. Every page has either dummy content or personal content. The dummy content will be stylized with CSS once new content has been developed. The user sees that the overall look is almost complete. 
